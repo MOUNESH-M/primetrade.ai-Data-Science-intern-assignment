@@ -31,13 +31,13 @@ Chart 2: Trade Size Behavior (Density Plot): Illustrates how capital deployment 
 Table 2: Behavioral Archetypes: Profiles of 3 distinct trader segments identified via unsupervised clustering.
 
 ## Executive Summary
-# Methodology
+## Methodology
 Data Cleaning & Alignment: Addressed a critical UNIX epoch millisecond discrepancy in the trader dataset. Converted granular execution timestamps into standardized daily objects to perform an exact inner join with daily market sentiment classifications.
 
-# Feature Engineering: 
+## Feature Engineering: 
 Calculated Account-Day metrics to create proxies for risk and behavior, engineering features such as Daily PnL, Win Rate, Average Trade Size (USD), and Long/Short Ratio.
 
-# Machine Learning: * Unsupervised: 
+## Machine Learning: * Unsupervised: 
 Applied K-Means Clustering on standardized lifetime trader metrics to segment the user base into distinct behavioral archetypes.
 
 **Supervised**: Developed a Random Forest Regressor to evaluate feature importance and predict Daily PnL.
@@ -52,7 +52,7 @@ Trader behavior dynamically adapts to downturns. During "Fear", platform trading
 K-Means clustering revealed three unique segments:
 
 ## High-Frequency Grinders: 
-Massive volume (~17.9k trades), small sizes (~$2.2k), highest win rate (47%).
+Massive volume (approx. 17.9k trades), small sizes (approx. $2.2k), highest win rate (47%).
 
 ## Institutional Whales: 
 Low frequency, massive capital deployment (~$20.7k avg size).
